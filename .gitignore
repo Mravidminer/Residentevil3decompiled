@@ -1,0 +1,24 @@
+# Compiled binaries and debug artifacts
+*.exe
+*.dll
+*.o
+*.obj
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+
+# Build output
+/build/
+/bin/
+/out/
+/dist/
+
+# Extracted or unpacked game assets (keep large/copyrighted dumps out of Git)
+/extracted/
+/extracted_assets/
+/asset_dump/
+/asset_dumps/
+/dumps/
+/unpacked/
